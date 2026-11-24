@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite the accompanying paper when using RLPRM. Final publication identifiers will be added when confirmed."
+message: "Please cite the accompanying paper when using RLPRM."
 type: software
 title: "RLPRM: Recursive Logit Path Reconstructor and Measurer"
 authors:
@@ -9,7 +9,9 @@ preferred-citation:
   type: article
   title: "Measuring the recoverability of all individual vehicle paths with incomplete and imperfect roadside vehicle identification sensors"
   journal: "Transportation Research Part C: Emerging Technologies"
-  notes: "Accepted manuscript; final publication identifiers pending confirmation."
+  year: 2027
+  volume: "194"
+  doi: "10.1016/j.trc.2026.106098"
   authors:
     - family-names: Qiu
       given-names: Shuhan

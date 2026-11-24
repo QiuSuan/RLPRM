@@ -1,10 +1,16 @@
-# RLPRM
+# RLPRM · 哪些路径符合摄像头留下的记录？
 
-**Recursive Logit Path Reconstructor and Measurer**
+[English](README.md) · [论文](https://doi.org/10.1016/j.trc.2026.106098) · [运行论文算例](#运行论文规模的-sioux-falls-算例) · [指标说明](docs/method.md)
 
-RLPRM 用来测量：在路侧传感器覆盖不完整、还会漏检的情况下，我们究竟能恢复多少车辆路径信息。核心是给定路径选择模型、OD 需求和传感器布局，计算路径的可恢复程度；布局优化是这套测量的一种应用。
+两台摄像头先后拍到了同一辆车。它在中间走过哪条路？多条路径都可能留下同样的记录，途中的摄像头也可能漏检。给定路网、检测系统和路径选择模型，RLPRM 衡量看到这些记录之后，这辆车的完整路径还剩多少不确定性。
 
-[English](README.md) · [数据来源](data/README.md) · [结果与复现](docs/reproduction.md) · [指标说明](docs/method.md)
+[![示意图：同一辆车在两个位置被拍到，其间有多条可能路径。点击观看 10 分 09 秒的项目介绍。](docs/media/overview-zh.png)](https://github.com/QiuSuan/RLPRM/releases/tag/v0.1.0)
+
+[观看项目介绍（10:09，英文配音 / 中英字幕）](https://github.com/QiuSuan/RLPRM/releases/tag/v0.1.0) · [仿真数据](data/README.md) · [实验结果与复现](docs/reproduction.md)
+
+**配套论文**　[Measuring the recoverability of all individual vehicle paths with incomplete and imperfect roadside vehicle identification sensors](https://doi.org/10.1016/j.trc.2026.106098)  
+Shuhan Qiu · Guoyang Qin · Chaoteng Wu · Melvin Wong · Xuejian Chen · Jian Sun  
+*Transportation Research Part C: Emerging Technologies* · [同济大学 TOPS 课题组](https://tops.tongji.edu.cn/)
 
 ## 运行论文规模的 Sioux Falls 算例
 
@@ -96,6 +102,6 @@ python main.py plot --input results --output outputs/paper_figures
 
 论文作者：Shuhan Qiu、Guoyang Qin、Chaoteng Wu、Melvin Wong、Xuejian Chen、Jian Sun。
 
-论文题目：*Measuring the recoverability of all individual vehicle paths with incomplete and imperfect roadside vehicle identification sensors*。Transportation Research Part C: Emerging Technologies，接受稿；最终书目信息和 DOI 确认后补充。软件引用信息见 `CITATION.cff`。
+论文题目：*Measuring the recoverability of all individual vehicle paths with incomplete and imperfect roadside vehicle identification sensors*。Transportation Research Part C: Emerging Technologies，第 194 卷（2027），文章号 106098。[DOI](https://doi.org/10.1016/j.trc.2026.106098)。软件引用信息见 `CITATION.cff`。
 
 当前为发布候选，代码许可证等待作者选择，尚未授予开源再利用许可。数据条款和第三方归属分别见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)，不能因仓库公开就推断所有数据和代码均可任意再分发。

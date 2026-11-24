@@ -1,10 +1,17 @@
-# RLPRM
+# RLPRM · Which routes fit the camera records?
 
-**Recursive Logit Path Reconstructor and Measurer**
+[中文说明](README.zh-CN.md) · [Paper](https://doi.org/10.1016/j.trc.2026.106098) · [Run the paper example](#run-the-paper-scale-sioux-falls-example) · [Metric definitions](docs/method.md)
 
-RLPRM measures how much individual vehicle-path information can be recovered from sparse and imperfect roadside observations. Its main use is to evaluate recoverability under a route-choice model, OD demand and sensor layout; layout search is one application of that measurement.
+Two cameras record the same car. Which roads did it take between them? Several paths can produce the same sightings, and a camera along the way can miss the car. Given a road network, a sensing system and a route-choice model, RLPRM measures how much uncertainty remains about the car’s complete path.
 
-[中文说明](README.zh-CN.md) · [Data and sources](data/README.md) · [Results and reproduction](docs/reproduction.md) · [Metric definitions](docs/method.md)
+[![Two sightings of the same car with several possible paths between them. Open the 10-minute project video.](docs/media/overview-en.png)](https://github.com/QiuSuan/RLPRM/releases/tag/v0.1.0)
+
+[Watch the overview (10:09, English audio with English and Chinese subtitles)](https://github.com/QiuSuan/RLPRM/releases/tag/v0.1.0) · [Simulation data](data/README.md) · [Results and reproduction](docs/reproduction.md)
+
+**Recursive Logit Path Reconstructor and Measurer**  
+**Research paper**　[Measuring the recoverability of all individual vehicle paths with incomplete and imperfect roadside vehicle identification sensors](https://doi.org/10.1016/j.trc.2026.106098)  
+Shuhan Qiu · Guoyang Qin · Chaoteng Wu · Melvin Wong · Xuejian Chen · Jian Sun  
+*Transportation Research Part C: Emerging Technologies* · [Tongji University TOPS Research Group](https://tops.tongji.edu.cn/)
 
 ## Run the paper-scale Sioux Falls example
 
@@ -117,8 +124,8 @@ docs/            metric scope and reproduction guide
 
 Please cite the accompanying paper:
 
-Shuhan Qiu, Guoyang Qin, Chaoteng Wu, Melvin Wong, Xuejian Chen, and Jian Sun. *Measuring the recoverability of all individual vehicle paths with incomplete and imperfect roadside vehicle identification sensors*. Transportation Research Part C: Emerging Technologies, accepted manuscript.
+Shuhan Qiu, Guoyang Qin, Chaoteng Wu, Melvin Wong, Xuejian Chen, and Jian Sun. *Measuring the recoverability of all individual vehicle paths with incomplete and imperfect roadside vehicle identification sensors*. Transportation Research Part C: Emerging Technologies, 194 (2027), 106098. [DOI](https://doi.org/10.1016/j.trc.2026.106098).
 
-`CITATION.cff` records the verified author and software-title metadata. A DOI and final publication details will be added when confirmed.
+`CITATION.cff` records the verified author and software-title metadata.
 
 This is a release candidate. The code license remains to be selected by the authors; no open-source reuse license is granted by this candidate. Dataset terms and third-party attribution are recorded separately in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Do not infer a license from the repository being visible on GitHub.
