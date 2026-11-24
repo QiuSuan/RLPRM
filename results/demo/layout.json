@@ -1,0 +1,15 @@
+{
+  "detectors": [
+    12,
+    1,
+    50,
+    60,
+    36,
+    63,
+    13,
+    6
+  ],
+  "physical_link_count": 76,
+  "detection_rate": 0.75,
+  "internal_link_ids_are_zero_based": true
+}

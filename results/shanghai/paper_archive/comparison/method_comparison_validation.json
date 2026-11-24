@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "source_run_count": 33,
+  "expanded_row_count": 108,
+  "champion_table_row_count": 36,
+  "source_run_breakdown": {
+    "Tang": 12,
+    "Tang-F": 12,
+    "RLPRM": 9
+  },
+  "maximum_sensor_cap": 45,
+  "bo_evaluations_per_source_run": 300,
+  "od_prior_sha256": "038470b0062a44cc7eb3de84617c7549ad81b7c9555b7166edf2b6877e303913",
+  "checks": [
+    "finite methods were optimized only under perfect detection",
+    "finite-method results are exact copies across display blocks",
+    "RLPRM results are exact copies across support display rows",
+    "full-observed variants retain every distinct observed path per OD",
+    "all layouts respect the <=45 sensor cap",
+    "all source runs use the same 300-evaluation search budget",
+    "layout JSON files match their champion source runs",
+    "K-effective support counts and empirical masses are present"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "checks": {
+    "artifact_hashes_match": true,
+    "paper_scale": true,
+    "manifest_protocol_consistent": true,
+    "frozen_input_hashes_match": true,
+    "finite_metrics": true,
+    "metric_constraints": true,
+    "archived_layout": true,
+    "layout_protocol_consistent": true,
+    "adr_consistent": true,
+    "objective_consistent": true,
+    "entropy_normalization_consistent": true,
+    "figures_present": true,
+    "numerical_checks_accepted": true
+  },
+  "checked_paths": 1020000,
+  "scope": "Fixed-layout full-scale population and result validation; not reproduction of a ten-seed optimized mean."
+}

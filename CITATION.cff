@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper when using RLPRM. Final publication identifiers will be added when confirmed."
+type: software
+title: "RLPRM: Recursive Logit Path Reconstructor and Measurer"
+authors:
+  - family-names: Qiu
+    given-names: Shuhan
+preferred-citation:
+  type: article
+  title: "Measuring the recoverability of all individual vehicle paths with incomplete and imperfect roadside vehicle identification sensors"
+  journal: "Transportation Research Part C: Emerging Technologies"
+  notes: "Accepted manuscript; final publication identifiers pending confirmation."
+  authors:
+    - family-names: Qiu
+      given-names: Shuhan
+    - family-names: Qin
+      given-names: Guoyang
+    - family-names: Wu
+      given-names: Chaoteng
+    - family-names: Wong
+      given-names: Melvin
+    - family-names: Chen
+      given-names: Xuejian
+    - family-names: Sun
+      given-names: Jian
+keywords:
+  - recursive logit
+  - path reconstruction
+  - recoverability
+  - sensor layout

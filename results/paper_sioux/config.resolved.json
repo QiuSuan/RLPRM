@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "workflow": "paper_fixed_layout",
+  "experiment_id": "sioux_paper_fixed_layout_theta1_seed2026",
+  "profile": "paper_fixed_layout",
+  "description": "Reevaluate one archived main-experiment layout at full paper scale; not a new search or the ten-seed paper mean.",
+  "network_dir": "inputs",
+  "frozen_dir": "inputs",
+  "saved_runs": "inputs/saved_runs.csv",
+  "layout_id": "main_theta1.00_seed2026",
+  "observation_seed": 2026,
+  "input_sha256": {
+    "node.csv": "105cdec1e36f8023d94a2b3595b43a5dda3c838910473af8d6a6b92fe6017201",
+    "link.csv": "0a383eea92e6a5a7239909e6f04e9de4548c09e9e60c1b2002ea5c70ca919b96",
+    "metadata.json": "c72683eed9a173ac11be69159b5c952c9472877291c2183d2b51f2844be2fc00",
+    "samples.npz": "81d68ee0f9054865534507369fee0489c184e6a8166264062078e7aef65dd1c7",
+    "transition.npz": "202531758d35860e451a0ba6521ae75714841c7f087dc715cfd69cfbcfcd272d",
+    "saved_runs.csv": "4b7c0cab452bf579627afacd3053c1e7d2a0bc109e936562f23dcaffa5395955"
+  },
+  "detection_rate": 1.0,
+  "lambda_adr": 0.05
+}

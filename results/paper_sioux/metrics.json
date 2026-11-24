@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "profile": "paper_fixed_layout",
+  "metric_scope": "Analytical segment-history route term plus sampled raw-label OD term; physical-route interpretation is conditional.",
+  "observation_mode": "raw",
+  "final": {
+    "npre": 0.1991833155340292,
+    "pfcr": 0.99666426671196,
+    "adr": 0.21052631578947367,
+    "objective": -0.786954635388457,
+    "H_od_prior_nats": 4.624972813284264,
+    "H_od_post_nats": 0.9678749110289931,
+    "H_path_prior_nats": 0.4232441377636968,
+    "H_path_segment_post_nats": 0.03764567881582762
+  },
+  "elapsed_seconds": 2.3673778000229504
+}

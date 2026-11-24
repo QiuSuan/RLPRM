@@ -1,0 +1,34 @@
+# Environments and Python caches
+.venv/
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# New runs and local checks
+outputs/
+runs/
+.tmp/
+*.log
+.coverage
+htmlcov/
+
+# Editors, OS metadata and credentials
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+
+# Large/private assets are released separately when appropriate
+*.pth
+*.pt
+*.ckpt
+*.mp4
+*.mov
+*.webm
+*.zip

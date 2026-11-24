@@ -1,0 +1,25 @@
+{
+  "detectors": [
+    1,
+    3,
+    4,
+    13,
+    19,
+    34,
+    49,
+    54,
+    58,
+    63,
+    64,
+    66,
+    67,
+    68,
+    69,
+    75
+  ],
+  "physical_link_count": 76,
+  "detection_rate": 1.0,
+  "internal_link_ids_are_zero_based": true,
+  "layout_id": "main_theta1.00_seed2026",
+  "archived_source_sha256": "83a6685ce3533763a3885de3d152b831051503641420e62b469e1df8894bb2d3"
+}

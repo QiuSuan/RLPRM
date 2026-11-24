@@ -1,0 +1,64 @@
+{
+  "b9e7bbf55a8509718ed9297323afcec0f6035ca24585aa6d0b5a35c9b9f873be": {
+    "INIT_PARAM": [
+      -2.0,
+      2.0,
+      0.0
+    ],
+    "LAMBDA_ADR": 0.05,
+    "BO_BASE": {
+      "n_init": 50,
+      "n_iter": 250,
+      "max_sensors": 10,
+      "min_sensors": 1,
+      "candidate_pool": 2500,
+      "candidate_random_frac": 0.65,
+      "mutate_base": "best",
+      "mutate_steps": 3,
+      "mutate_per_base": 200,
+      "p_add": 0.35,
+      "p_remove": 0.35,
+      "p_swap": 0.3,
+      "surrogate": "et",
+      "standardize_y": true,
+      "gp_kernel": "matern",
+      "gp_alpha": 1e-06,
+      "gp_n_restarts": 2,
+      "n_estimators": 200,
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "acquisition": "ei",
+      "xi": 0.01,
+      "kappa": 2.0,
+      "init_size_mode": "uniform",
+      "seed": 0,
+      "verbose_every": 1
+    },
+    "RLPR_EVAL_CFG": {
+      "prior_seq_by_od": null,
+      "prior_valid_by_od": null,
+      "prior_paths_by_od": null,
+      "num_outer_samples": 10000,
+      "max_path_len": null,
+      "seed": 0,
+      "obs_truncation_mass": 1.0,
+      "od_probs": null,
+      "denom_eps": 1e-30,
+      "rowsum_eps": 1e-30,
+      "solver_cfg": {
+        "use_scipy": true,
+        "use_torch": false,
+        "use_factorization": true,
+        "use_batched_rhs": true,
+        "rhs_chunk_size": 80,
+        "iterative_fallback": true
+      },
+      "pfcr_count_origin_detection": true,
+      "verbose": 0
+    },
+    "OD_MAX_PAIRS": null,
+    "OD_SAMPLE_SEED": 12345,
+    "BO_HISTORY_EVERY": 5,
+    "CANDIDATE_MODE": "rl_topk"
+  }
+}

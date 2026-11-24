@@ -1,0 +1,106 @@
+{
+  "version": "sf_beta_reoptimization_main_aligned_v2",
+  "network": "SiouxFalls",
+  "base_beta": [
+    -2.0,
+    2.0,
+    0.0
+  ],
+  "scenarios": [
+    {
+      "scenario": "baseline",
+      "label": "Baseline",
+      "changed_coefficient": "none",
+      "perturbation_factor": 1.0,
+      "length_factor": 1.0,
+      "caplen_factor": 1.0,
+      "beta": [
+        -2.0,
+        2.0,
+        0.0
+      ]
+    },
+    {
+      "scenario": "length_x0.8",
+      "label": "Length x0.8",
+      "changed_coefficient": "length",
+      "perturbation_factor": 0.8,
+      "length_factor": 0.8,
+      "caplen_factor": 1.0,
+      "beta": [
+        -1.6,
+        2.0,
+        0.0
+      ]
+    },
+    {
+      "scenario": "length_x1.2",
+      "label": "Length x1.2",
+      "changed_coefficient": "length",
+      "perturbation_factor": 1.2,
+      "length_factor": 1.2,
+      "caplen_factor": 1.0,
+      "beta": [
+        -2.4,
+        2.0,
+        0.0
+      ]
+    },
+    {
+      "scenario": "caplen_x0.8",
+      "label": "Capacity-length x0.8",
+      "changed_coefficient": "capacity_length",
+      "perturbation_factor": 0.8,
+      "length_factor": 1.0,
+      "caplen_factor": 0.8,
+      "beta": [
+        -2.0,
+        1.6,
+        0.0
+      ]
+    },
+    {
+      "scenario": "caplen_x1.2",
+      "label": "Capacity-length x1.2",
+      "changed_coefficient": "capacity_length",
+      "perturbation_factor": 1.2,
+      "length_factor": 1.0,
+      "caplen_factor": 1.2,
+      "beta": [
+        -2.0,
+        2.4,
+        0.0
+      ]
+    }
+  ],
+  "bo_seeds": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030,
+    2031,
+    2032,
+    2033,
+    2034,
+    2035
+  ],
+  "theta0": 0.0,
+  "theta1": 1.0,
+  "budget_nmax": 16,
+  "lambda_adr": 0.05,
+  "bo_n_init": 50,
+  "bo_n_iter": 250,
+  "bo_candidate_pool": 2500,
+  "optimization_samples_per_od": 10000,
+  "final_samples_per_od": 10000,
+  "optimization_sample_seed_rule": "bo_seed + optimization_sample_seed_offset + od_index",
+  "optimization_sample_seed_offset": 3000,
+  "final_sample_seed_base": 19000,
+  "optimization_evaluation_seed_rule": "bo_seed + optimization_evaluation_seed_offset",
+  "optimization_evaluation_seed_offset": 9000,
+  "final_evaluation_seed": 4242,
+  "min_od_hops": 6,
+  "od_max_pairs": null,
+  "od_sample_seed": 12345
+}

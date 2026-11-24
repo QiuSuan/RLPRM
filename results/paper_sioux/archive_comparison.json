@@ -1,0 +1,52 @@
+{
+  "archive_row": {
+    "source_json": "20260126_233339_unified_exp_rlpr_bo_adr0.21_K00_theta00.00_theta11.00_seed2026.json",
+    "source_sha256": "83a6685ce3533763a3885de3d152b831051503641420e62b469e1df8894bb2d3",
+    "protocol_sha256": "b9e7bbf55a8509718ed9297323afcec0f6035ca24585aa6d0b5a35c9b9f873be",
+    "timestamp": "20260126_233339",
+    "method": "rlpr",
+    "optimizer": "bo",
+    "seed": "2026",
+    "theta0": "0.0",
+    "theta1": "1.0",
+    "sensor_budget": "16",
+    "adr_upper": "0.21052631578947367",
+    "K": "0",
+    "num_links": "76",
+    "num_od_pairs": "102",
+    "detectors": "[1,4,13,3,68,64,67,19,75,54,58,69,49,66,63,34]",
+    "sensor_count": "16",
+    "objective_own": "-0.7869740624105847",
+    "npre_own": "0.19916388851190295",
+    "pfcr_own": "0.9966642667119613",
+    "adr_own": "0.21052631578947367",
+    "npre_rlpr": "0.19916388851190295",
+    "pfcr_rlpr": "0.9966642667119613",
+    "adr_rlpr": "0.21052631578947367",
+    "runtime_s": "307.51926489989273",
+    "execution_source_hash": "not_recorded"
+  },
+  "archived_single_seed": {
+    "npre": 0.19916388851190295,
+    "pfcr": 0.9966642667119613,
+    "adr": 0.21052631578947367,
+    "objective": -0.7869740624105847
+  },
+  "current_fixed_layout": {
+    "npre": 0.1991833155340292,
+    "pfcr": 0.99666426671196,
+    "adr": 0.21052631578947367,
+    "objective": -0.786954635388457,
+    "H_od_prior_nats": 4.624972813284264,
+    "H_od_post_nats": 0.9678749110289931,
+    "H_path_prior_nats": 0.4232441377636968,
+    "H_path_segment_post_nats": 0.03764567881582762
+  },
+  "current_minus_archived": {
+    "npre": 1.9427022126261573e-05,
+    "pfcr": -1.3322676295501878e-15,
+    "adr": 0.0,
+    "objective": 1.942702212764935e-05
+  },
+  "scope": "Current-kernel fixed-layout reevaluation on the frozen first-arrival population. Neither a new BO search nor the paper's ten-seed mean; historical execution-source hashes were not recorded."
+}

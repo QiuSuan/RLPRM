@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "experiment_id": "sioux_demo",
+  "profile": "demo",
+  "metric_scope": "Analytical segment-history route term plus sampled raw-label OD term; physical-route interpretation is conditional.",
+  "boundary": "first_destination_arrival_then_dummy",
+  "observation_mode": "raw",
+  "od_prior": "uniform_over_selected_link_ODs",
+  "entropy_units": "nats",
+  "od_pairs": [
+    [
+      4,
+      67
+    ],
+    [
+      3,
+      74
+    ],
+    [
+      64,
+      3
+    ],
+    [
+      60,
+      1
+    ]
+  ],
+  "physical_links": 76,
+  "search_path_seed_base": 5026,
+  "final_path_seed_base": 32026,
+  "python": "3.10.20",
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "pandas": "2.2.3",
+    "networkx": "3.4.2",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.10.0",
+    "torch": "2.7.0+cpu"
+  },
+  "code_sha256": {
+    "rlprm/__init__.py": "df848ffd348db5b49a6e2cc3746e67134d8a36aeef98b410a369cc2169637792",
+    "rlprm/__main__.py": "307299fda7b77d22c64cb51430ec75e5f59d78e9c948786afb3b2544fe45e4b7",
+    "rlprm/cli.py": "d58b28fb85acffc840dd543a1f6b5a89e405838d50667df46fc291340d9001b5",
+    "rlprm/core/__init__.py": "901bf4610bfd89b058a0ed8c26886012e6c16df443a0f977af69cf122fbefb65",
+    "rlprm/core/bayesian_surrogate_optimization_discrete.py": "4ee0354ea7cb2b7d2166238280ed07ea6e60ebb45a4e2bad48abcba6082592ff",
+    "rlprm/core/castillo2010_layout_optimizer.py": "58430aa91c0313230db3ab4b605c5e579ccb04376bbc1a557764737746d3acc2",
+    "rlprm/core/castillo_layout_optimizer.py": "141f67e726a4cade2c9169700379b0cfe4c1f61430ff6bf385f58091e9b07da1",
+    "rlprm/core/dataset.py": "fba94f120646763f96b7d84e9e176c9bb5a16d4a5cecd65c9cbbdd5be775f1a8",
+    "rlprm/core/graph.py": "da1540cbe92c44194b873f695d8192ed2455d8bf3d4852dce9bc790fd55b1408",
+    "rlprm/core/LBFGS.py": "5ccda68cd20cd250af577facd0829efbeaca814ef28a7c22740b55578fa3f2b0",
+    "rlprm/core/LinearSolveManager.py": "636852eaa8d5c9bd59803a8e3c6502a7726d95ec2d58ecba4b24e11876fc1cbf",
+    "rlprm/core/model_UERL_DeC.py": "79c395fc04f9546c4cc264d9ed123ae73f371b7f650107b2b07d169851b1de20",
+    "rlprm/core/Model_utils.py": "34c55b872df04a8c855f15478f6e41bee8acf264f2846a267d2d35c440b52150",
+    "rlprm/core/naive_rl_layout_optimizer.py": "0a4ab8d514d27b94ddde4358624a36cadc4db884029ea3790dd26236f9a6c2bb",
+    "rlprm/core/RLPR.py": "38a8643724452872ff50d8704dc7f4bea7e8bc8b1264ecbca903da44ddc093ef",
+    "rlprm/core/RLPR_base.py": "a7150dca7e1afe2f531326b0200dbfe04718613c9065f32525a1854316270a64",
+    "rlprm/core/rlpr_layout_optimizer.py": "daa83bd033fa579bc4777c6d43ae99a4f61cd2a496815de8824b5ecdb489a29e",
+    "rlprm/core/tang_layout_optimizer.py": "872e829191fcb2021998dd13912db43478214af2c9397abd3beba492d4824a79",
+    "rlprm/network.py": "66ca999432ed3a3d7581a051b1873729d22c14c89928de0192376958d02f4fb6",
+    "rlprm/pipeline.py": "8af53ba3cf602fc7c8af26cefbb57b7bc124ca526178f14c432dcc9b66bfb19a"
+  },
+  "artifact_sha256": {
+    "config.resolved.json": "c2a88aa7839644ac63112b72d56d27ccfaaf917af73ace33f1a468783984948f",
+    "inputs/link.csv": "0a383eea92e6a5a7239909e6f04e9de4548c09e9e60c1b2002ea5c70ca919b96",
+    "inputs/node.csv": "105cdec1e36f8023d94a2b3595b43a5dda3c838910473af8d6a6b92fe6017201",
+    "layout.json": "c8a90a74e6cbdbffb0a4bf3ca07b0a6cdd2716bfdf222b967556792a63940939",
+    "metrics.csv": "1d2c70d5932791e9d59b55e7fd3fab7e142f1c691d94b82e125c277f32c42c9c",
+    "metrics.json": "531e3c55ae046368862ebacc4e736776fa597749669d5105b33f306535bb4d11",
+    "prior_samples_final.npz": "393243a0156b053397c10414cc97182eaa4d79c9abe3fa00acfb022b18c43501",
+    "prior_samples_search.npz": "4656cb05f878434ea2adeaed7a8734584f510eb8e9bec782d83438dd8368a943",
+    "search_evaluations.json": "d4607c159592fc81b9a51219db9127195f6c5315849f6e89ecfab29664fc814a",
+    "search_history.csv": "2319db1beb13cb12879219f164db8cdd0d6e2b5a9986876d7078f677e4d76468",
+    "transition.npz": "6623d496acdc17e0dd10c1addce9f083f495fd5b7cab7f9d969d79916863ca95"
+  }
+}

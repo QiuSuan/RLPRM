@@ -1,0 +1,11 @@
+{
+  "record_id": "sioux_paper_fixed_layout_theta1_seed2026",
+  "title": "Sioux Falls paper-scale fixed-layout evaluation",
+  "status": "completed",
+  "phase": "completed",
+  "completed_units": 1,
+  "total_units": 1,
+  "unit_label": "validated fixed-layout result",
+  "owning_task_title": "RLPRM paper example",
+  "summary": "Full-scale fixed-layout result validated."
+}

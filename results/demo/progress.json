@@ -1,0 +1,11 @@
+{
+  "record_id": "sioux_demo",
+  "title": "Sioux Falls layout search",
+  "phase": "completed",
+  "status": "completed",
+  "completed_units": 8,
+  "total_units": 8,
+  "unit_label": "validated layout evaluations",
+  "owning_task_title": "RLPRM configured simulation",
+  "summary": "Canonical metrics, samples and figures validated."
+}

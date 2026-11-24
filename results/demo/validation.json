@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "checks": {
+    "artifact_hashes_match": true,
+    "finite_metrics": true,
+    "valid_detector_ids": true,
+    "sensor_budget": true,
+    "metric_constraints": true,
+    "adr_consistent": true,
+    "objective_consistent": true,
+    "saved_search_evaluations_are_valid": true,
+    "first_arrival_paths_and_sample_counts": true,
+    "transition_probability_and_destination_boundary": true,
+    "figures_present": true
+  },
+  "checked_paths": 1280,
+  "scope": "Artifact integrity and numerical/structural constraints; not a global-optimality proof."
+}

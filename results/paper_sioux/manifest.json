@@ -1,0 +1,464 @@
+{
+  "schema_version": 1,
+  "workflow": "paper_fixed_layout",
+  "profile": "paper_fixed_layout",
+  "experiment_id": "sioux_paper_fixed_layout_theta1_seed2026",
+  "od_pairs": [
+    [
+      0,
+      63
+    ],
+    [
+      0,
+      64
+    ],
+    [
+      0,
+      65
+    ],
+    [
+      0,
+      66
+    ],
+    [
+      0,
+      67
+    ],
+    [
+      0,
+      68
+    ],
+    [
+      0,
+      69
+    ],
+    [
+      0,
+      70
+    ],
+    [
+      0,
+      71
+    ],
+    [
+      0,
+      72
+    ],
+    [
+      2,
+      56
+    ],
+    [
+      2,
+      57
+    ],
+    [
+      2,
+      58
+    ],
+    [
+      2,
+      59
+    ],
+    [
+      2,
+      60
+    ],
+    [
+      2,
+      61
+    ],
+    [
+      2,
+      62
+    ],
+    [
+      2,
+      66
+    ],
+    [
+      2,
+      67
+    ],
+    [
+      2,
+      68
+    ],
+    [
+      2,
+      69
+    ],
+    [
+      3,
+      73
+    ],
+    [
+      3,
+      74
+    ],
+    [
+      3,
+      75
+    ],
+    [
+      4,
+      56
+    ],
+    [
+      4,
+      57
+    ],
+    [
+      4,
+      58
+    ],
+    [
+      4,
+      59
+    ],
+    [
+      4,
+      60
+    ],
+    [
+      4,
+      61
+    ],
+    [
+      4,
+      62
+    ],
+    [
+      4,
+      66
+    ],
+    [
+      4,
+      67
+    ],
+    [
+      4,
+      68
+    ],
+    [
+      4,
+      69
+    ],
+    [
+      11,
+      73
+    ],
+    [
+      11,
+      74
+    ],
+    [
+      11,
+      75
+    ],
+    [
+      13,
+      63
+    ],
+    [
+      13,
+      64
+    ],
+    [
+      13,
+      65
+    ],
+    [
+      13,
+      66
+    ],
+    [
+      13,
+      67
+    ],
+    [
+      13,
+      68
+    ],
+    [
+      13,
+      69
+    ],
+    [
+      13,
+      70
+    ],
+    [
+      13,
+      71
+    ],
+    [
+      13,
+      72
+    ],
+    [
+      18,
+      73
+    ],
+    [
+      18,
+      74
+    ],
+    [
+      18,
+      75
+    ],
+    [
+      38,
+      13
+    ],
+    [
+      38,
+      14
+    ],
+    [
+      38,
+      15
+    ],
+    [
+      41,
+      2
+    ],
+    [
+      41,
+      3
+    ],
+    [
+      44,
+      0
+    ],
+    [
+      44,
+      1
+    ],
+    [
+      45,
+      0
+    ],
+    [
+      45,
+      1
+    ],
+    [
+      45,
+      2
+    ],
+    [
+      45,
+      3
+    ],
+    [
+      52,
+      0
+    ],
+    [
+      52,
+      1
+    ],
+    [
+      55,
+      0
+    ],
+    [
+      55,
+      1
+    ],
+    [
+      58,
+      0
+    ],
+    [
+      58,
+      1
+    ],
+    [
+      60,
+      0
+    ],
+    [
+      60,
+      1
+    ],
+    [
+      61,
+      2
+    ],
+    [
+      61,
+      3
+    ],
+    [
+      62,
+      0
+    ],
+    [
+      62,
+      1
+    ],
+    [
+      62,
+      2
+    ],
+    [
+      62,
+      3
+    ],
+    [
+      63,
+      0
+    ],
+    [
+      63,
+      1
+    ],
+    [
+      64,
+      0
+    ],
+    [
+      64,
+      1
+    ],
+    [
+      64,
+      2
+    ],
+    [
+      64,
+      3
+    ],
+    [
+      65,
+      13
+    ],
+    [
+      65,
+      14
+    ],
+    [
+      65,
+      15
+    ],
+    [
+      67,
+      0
+    ],
+    [
+      67,
+      1
+    ],
+    [
+      68,
+      2
+    ],
+    [
+      68,
+      3
+    ],
+    [
+      69,
+      2
+    ],
+    [
+      69,
+      3
+    ],
+    [
+      71,
+      0
+    ],
+    [
+      71,
+      1
+    ],
+    [
+      71,
+      2
+    ],
+    [
+      71,
+      3
+    ],
+    [
+      72,
+      13
+    ],
+    [
+      72,
+      14
+    ],
+    [
+      72,
+      15
+    ],
+    [
+      74,
+      2
+    ],
+    [
+      74,
+      3
+    ],
+    [
+      75,
+      2
+    ],
+    [
+      75,
+      3
+    ]
+  ],
+  "physical_links": 76,
+  "samples_per_od": 10000,
+  "checked_paths": 1020000,
+  "od_prior": "uniform",
+  "observation_mode": "raw",
+  "metric_scope": "Analytical segment-history route term plus sampled raw-label OD term; physical-route interpretation is conditional.",
+  "numerical_checks_enabled": true,
+  "code_sha256": {
+    "rlprm/__init__.py": "df848ffd348db5b49a6e2cc3746e67134d8a36aeef98b410a369cc2169637792",
+    "rlprm/__main__.py": "307299fda7b77d22c64cb51430ec75e5f59d78e9c948786afb3b2544fe45e4b7",
+    "rlprm/archive_plots.py": "10427539a13957adfc6f70e07f812df10b49b25675fc583b6737155ab3e8ccda",
+    "rlprm/cli.py": "0204c94903cecf522497350611a029f3b42fc931b9c113bf7e4ae2e899f7b0ad",
+    "rlprm/core/__init__.py": "901bf4610bfd89b058a0ed8c26886012e6c16df443a0f977af69cf122fbefb65",
+    "rlprm/core/bayesian_surrogate_optimization_discrete.py": "4ee0354ea7cb2b7d2166238280ed07ea6e60ebb45a4e2bad48abcba6082592ff",
+    "rlprm/core/castillo2010_layout_optimizer.py": "58430aa91c0313230db3ab4b605c5e579ccb04376bbc1a557764737746d3acc2",
+    "rlprm/core/castillo_layout_optimizer.py": "141f67e726a4cade2c9169700379b0cfe4c1f61430ff6bf385f58091e9b07da1",
+    "rlprm/core/dataset.py": "fba94f120646763f96b7d84e9e176c9bb5a16d4a5cecd65c9cbbdd5be775f1a8",
+    "rlprm/core/graph.py": "da1540cbe92c44194b873f695d8192ed2455d8bf3d4852dce9bc790fd55b1408",
+    "rlprm/core/LBFGS.py": "5ccda68cd20cd250af577facd0829efbeaca814ef28a7c22740b55578fa3f2b0",
+    "rlprm/core/LinearSolveManager.py": "b6c2e6ac3298d40d6f3c61951f18bf2d4194fb3c0f2da6a393cbe1fcfa7b4b3f",
+    "rlprm/core/model_UERL_DeC.py": "79c395fc04f9546c4cc264d9ed123ae73f371b7f650107b2b07d169851b1de20",
+    "rlprm/core/Model_utils.py": "34c55b872df04a8c855f15478f6e41bee8acf264f2846a267d2d35c440b52150",
+    "rlprm/core/naive_rl_layout_optimizer.py": "0a4ab8d514d27b94ddde4358624a36cadc4db884029ea3790dd26236f9a6c2bb",
+    "rlprm/core/numerical_diagnostics.py": "4957477dbae721265d2d96c22ea6c0c7cc0a804ceaf4b2e5178e5950b9772988",
+    "rlprm/core/RLPR.py": "38a8643724452872ff50d8704dc7f4bea7e8bc8b1264ecbca903da44ddc093ef",
+    "rlprm/core/RLPR_base.py": "a7150dca7e1afe2f531326b0200dbfe04718613c9065f32525a1854316270a64",
+    "rlprm/core/rlpr_layout_optimizer.py": "daa83bd033fa579bc4777c6d43ae99a4f61cd2a496815de8824b5ecdb489a29e",
+    "rlprm/core/tang_layout_optimizer.py": "872e829191fcb2021998dd13912db43478214af2c9397abd3beba492d4824a79",
+    "rlprm/network.py": "66ca999432ed3a3d7581a051b1873729d22c14c89928de0192376958d02f4fb6",
+    "rlprm/paper_example.py": "03cd5a3cc9e8660c81e696aa745b2902ab3a494f890d8340c4b711896b2b822b",
+    "rlprm/pipeline.py": "94ad08582539d8c9c42b3a76300db946e834bfe346ee4ef766a0fe311314f62c"
+  },
+  "artifact_sha256": {
+    "archive_comparison.json": "afe7f4f2540c1e4671e87e2a07dc6152998705dcf4800f54be78be335bad10a9",
+    "config.resolved.json": "8e19c2728f3e8d1efdb5fe0ac2c797c4da1631381193b98ddc2ce9fadc582fb0",
+    "figures/layout.png": "1d65d63ed06f746d04c65225c5cf784792dfba112a665cbf672db6ffb349a52e",
+    "figures/recoverability.png": "3b537a9673bbffffdafd4b6d4be617f3a865a1530478e78e78667c023245a6a4",
+    "inputs/link.csv": "0a383eea92e6a5a7239909e6f04e9de4548c09e9e60c1b2002ea5c70ca919b96",
+    "inputs/metadata.json": "c72683eed9a173ac11be69159b5c952c9472877291c2183d2b51f2844be2fc00",
+    "inputs/node.csv": "105cdec1e36f8023d94a2b3595b43a5dda3c838910473af8d6a6b92fe6017201",
+    "inputs/samples.npz": "81d68ee0f9054865534507369fee0489c184e6a8166264062078e7aef65dd1c7",
+    "inputs/saved_runs.csv": "4b7c0cab452bf579627afacd3053c1e7d2a0bc109e936562f23dcaffa5395955",
+    "inputs/transition.npz": "202531758d35860e451a0ba6521ae75714841c7f087dc715cfd69cfbcfcd272d",
+    "layout.json": "a65d29b0a29d0a830911f0d41fc6cba8a6d3ef55cf1144d29311da336e21526c",
+    "metrics.csv": "81ce7e76a0aa7b9df24f03f945eaddb452dd5a6685510b750be0249f7e5d46b0",
+    "metrics.json": "1cbb31bb5780889d9929fcd5d35b9d5151ec944b57714cd75c9d57055801c2d3",
+    "numerical_diagnostics.json": "37a810f40fbc6579da3ebc9c100a4933b4a336204c004f2ef37709ec788afe98"
+  }
+}

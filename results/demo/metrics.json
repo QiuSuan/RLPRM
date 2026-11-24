@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "profile": "demo",
+  "metric_scope": "Analytical segment-history route term plus sampled raw-label OD term; physical-route interpretation is conditional.",
+  "observation_mode": "raw",
+  "final": {
+    "npre": 0.3747589105117277,
+    "pfcr": 0.7208634586865044,
+    "adr": 0.10526315789473684,
+    "objective": -0.3408413902800398,
+    "H_od_prior_nats": 1.3862943611198906,
+    "H_od_post_nats": 0.28753124830797,
+    "H_path_prior_nats": 0.4269743297317351,
+    "H_path_segment_post_nats": 0.39200735074061205
+  },
+  "search_best": {
+    "npre": 0.36348689034872544,
+    "pfcr": 0.7208634586865044,
+    "adr": 0.10526315789473684,
+    "objective": -0.35211341044304206,
+    "H_od_prior_nats": 1.3862943611198906,
+    "H_od_post_nats": 0.2670920470637498,
+    "H_path_prior_nats": 0.4269743297317351,
+    "H_path_segment_post_nats": 0.39200735074061205
+  },
+  "search_evaluations": 8,
+  "elapsed_seconds": 6.5953010999946855
+}

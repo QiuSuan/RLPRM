@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "experiment_id": "sioux_demo",
+  "profile": "demo",
+  "network_dir": "../data/sioux_falls",
+  "coefficients": [-2.0, 2.0, 0.0],
+  "seed": 2026,
+  "od_seed": 12345,
+  "min_od_hops": 6,
+  "max_od_pairs": 4,
+  "search_samples_per_od": 64,
+  "final_samples_per_od": 256,
+  "detection_rate": 0.75,
+  "lambda_adr": 0.05,
+  "bo": {
+    "n_init": 3,
+    "n_iter": 5,
+    "min_sensors": 1,
+    "max_sensors": 8,
+    "candidate_pool": 64,
+    "surrogate": "et",
+    "n_estimators": 32,
+    "n_jobs": 1,
+    "verbose_every": 1
+  }
+}

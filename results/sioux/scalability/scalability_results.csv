@@ -1,0 +1,73 @@
+network,num_nodes,num_links,method,rate,repeat,time
+Barcelona,930,2522,Core.rlpr_layout_optimizer,0.25,0,0.8034046119998675
+Barcelona,930,2522,Core.naive_rl_layout_optimizer,0.25,0,0.011746700999792666
+Barcelona,930,2522,Core.rlpr_layout_optimizer,0.5,0,1.895452655000845
+Barcelona,930,2522,Core.naive_rl_layout_optimizer,0.5,0,0.016224978000391275
+Barcelona,930,2522,Core.rlpr_layout_optimizer,0.75,0,3.1567387709999455
+Barcelona,930,2522,Core.naive_rl_layout_optimizer,0.75,0,0.017862924999790267
+Barcelona,930,2522,Core.rlpr_layout_optimizer,0.25,1,0.8264895219996106
+Barcelona,930,2522,Core.naive_rl_layout_optimizer,0.25,1,0.013598540999228135
+Barcelona,930,2522,Core.rlpr_layout_optimizer,0.5,1,1.9134439440001734
+Barcelona,930,2522,Core.naive_rl_layout_optimizer,0.5,1,0.019491436999524013
+Barcelona,930,2522,Core.rlpr_layout_optimizer,0.75,1,3.3064986240002328
+Barcelona,930,2522,Core.naive_rl_layout_optimizer,0.75,1,0.021390386999119073
+Barcelona,930,2522,Core.rlpr_layout_optimizer,0.25,2,0.8013229899993166
+Barcelona,930,2522,Core.naive_rl_layout_optimizer,0.25,2,0.011935883000260218
+Barcelona,930,2522,Core.rlpr_layout_optimizer,0.5,2,1.8585848110006191
+Barcelona,930,2522,Core.naive_rl_layout_optimizer,0.5,2,0.016858186000026764
+Barcelona,930,2522,Core.rlpr_layout_optimizer,0.75,2,3.170377872999525
+Barcelona,930,2522,Core.naive_rl_layout_optimizer,0.75,2,0.019391535999020562
+SiouxFalls,24,76,Core.rlpr_layout_optimizer,0.25,0,0.0068205999850761145
+SiouxFalls,24,76,Core.naive_rl_layout_optimizer,0.25,0,0.0068474250147119164
+SiouxFalls,24,76,Core.rlpr_layout_optimizer,0.5,0,0.011160449997987598
+SiouxFalls,24,76,Core.naive_rl_layout_optimizer,0.5,0,0.007967975019710138
+SiouxFalls,24,76,Core.rlpr_layout_optimizer,0.75,0,0.014927650016034022
+SiouxFalls,24,76,Core.naive_rl_layout_optimizer,0.75,0,0.009115824999753386
+SiouxFalls,24,76,Core.rlpr_layout_optimizer,0.25,1,0.008321949979290366
+SiouxFalls,24,76,Core.naive_rl_layout_optimizer,0.25,1,0.006946199981030077
+SiouxFalls,24,76,Core.rlpr_layout_optimizer,0.5,1,0.0104029499925673
+SiouxFalls,24,76,Core.naive_rl_layout_optimizer,0.5,1,0.00682945002336055
+SiouxFalls,24,76,Core.rlpr_layout_optimizer,0.75,1,0.015174250002019107
+SiouxFalls,24,76,Core.naive_rl_layout_optimizer,0.75,1,0.007832999981474131
+SiouxFalls,24,76,Core.rlpr_layout_optimizer,0.25,2,0.00822655000956729
+SiouxFalls,24,76,Core.naive_rl_layout_optimizer,0.25,2,0.006973349954932928
+SiouxFalls,24,76,Core.rlpr_layout_optimizer,0.5,2,0.015100899967364967
+SiouxFalls,24,76,Core.naive_rl_layout_optimizer,0.5,2,0.008698899997398257
+SiouxFalls,24,76,Core.rlpr_layout_optimizer,0.75,2,0.021059999999124557
+SiouxFalls,24,76,Core.naive_rl_layout_optimizer,0.75,2,0.009834999975282699
+Eastern Massachusetts,74,258,Core.rlpr_layout_optimizer,0.25,0,0.020828796970432228
+Eastern Massachusetts,74,258,Core.naive_rl_layout_optimizer,0.25,0,0.00911631515235499
+Eastern Massachusetts,74,258,Core.rlpr_layout_optimizer,0.5,0,0.05646047878756442
+Eastern Massachusetts,74,258,Core.naive_rl_layout_optimizer,0.5,0,0.012187536364901021
+Eastern Massachusetts,74,258,Core.rlpr_layout_optimizer,0.75,0,0.07922178181946617
+Eastern Massachusetts,74,258,Core.naive_rl_layout_optimizer,0.75,0,0.012904654546273929
+Eastern Massachusetts,74,258,Core.rlpr_layout_optimizer,0.25,1,0.013268692308487609
+Eastern Massachusetts,74,258,Core.naive_rl_layout_optimizer,0.25,1,0.008268343589196984
+Eastern Massachusetts,74,258,Core.rlpr_layout_optimizer,0.5,1,0.03413321281998204
+Eastern Massachusetts,74,258,Core.naive_rl_layout_optimizer,0.5,1,0.010318346154422332
+Eastern Massachusetts,74,258,Core.rlpr_layout_optimizer,0.75,1,0.06027310512936077
+Eastern Massachusetts,74,258,Core.naive_rl_layout_optimizer,0.75,1,0.011467482049901707
+Eastern Massachusetts,74,258,Core.rlpr_layout_optimizer,0.25,2,0.018541532651787356
+Eastern Massachusetts,74,258,Core.naive_rl_layout_optimizer,0.25,2,0.009594922450523138
+Eastern Massachusetts,74,258,Core.rlpr_layout_optimizer,0.5,2,0.06789775714230704
+Eastern Massachusetts,74,258,Core.naive_rl_layout_optimizer,0.5,2,0.013431610202188698
+Eastern Massachusetts,74,258,Core.rlpr_layout_optimizer,0.75,2,0.1142853183686087
+Eastern Massachusetts,74,258,Core.naive_rl_layout_optimizer,0.75,2,0.01633734897976475
+Anaheim,416,914,Core.rlpr_layout_optimizer,0.25,0,0.05979292399948463
+Anaheim,416,914,Core.naive_rl_layout_optimizer,0.25,0,0.009367251000367106
+Anaheim,416,914,Core.rlpr_layout_optimizer,0.5,0,0.15484729900024832
+Anaheim,416,914,Core.naive_rl_layout_optimizer,0.5,0,0.011061291000805796
+Anaheim,416,914,Core.rlpr_layout_optimizer,0.75,0,0.28796782099991103
+Anaheim,416,914,Core.naive_rl_layout_optimizer,0.75,0,0.011494751999853179
+Anaheim,416,914,Core.rlpr_layout_optimizer,0.25,1,0.053305094999959696
+Anaheim,416,914,Core.naive_rl_layout_optimizer,0.25,1,0.008114521000534296
+Anaheim,416,914,Core.rlpr_layout_optimizer,0.5,1,0.15491900900029576
+Anaheim,416,914,Core.naive_rl_layout_optimizer,0.5,1,0.010641214998904615
+Anaheim,416,914,Core.rlpr_layout_optimizer,0.75,1,0.2952817419997882
+Anaheim,416,914,Core.naive_rl_layout_optimizer,0.75,1,0.012003185999346896
+Anaheim,416,914,Core.rlpr_layout_optimizer,0.25,2,0.16283876999979838
+Anaheim,416,914,Core.naive_rl_layout_optimizer,0.25,2,0.020560161999892444
+Anaheim,416,914,Core.rlpr_layout_optimizer,0.5,2,0.38641439999919386
+Anaheim,416,914,Core.naive_rl_layout_optimizer,0.5,2,0.02483760999981314
+Anaheim,416,914,Core.rlpr_layout_optimizer,0.75,2,0.38806637600064275
+Anaheim,416,914,Core.naive_rl_layout_optimizer,0.75,2,0.012994072999572382

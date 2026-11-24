@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "experiment_id": "sioux_current_kernel_reference",
+  "profile": "full_simulation",
+  "description": "Extended current-kernel simulation. This is separate from archived paper optimization results and has not been rerun for release testing.",
+  "network_dir": "../data/sioux_falls",
+  "coefficients": [-2.0, 2.0, 0.0],
+  "seed": 2026,
+  "od_seed": 12345,
+  "min_od_hops": 6,
+  "max_od_pairs": null,
+  "search_samples_per_od": 10000,
+  "final_samples_per_od": 10000,
+  "detection_rate": 0.75,
+  "lambda_adr": 0.05,
+  "bo": {
+    "n_init": 50,
+    "n_iter": 250,
+    "min_sensors": 1,
+    "max_sensors": 16,
+    "candidate_pool": 2500,
+    "surrogate": "et",
+    "n_estimators": 200,
+    "n_jobs": 1,
+    "verbose_every": 25
+  }
+}

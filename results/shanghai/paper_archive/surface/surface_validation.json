@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "expected_points": 700,
+  "completed_point_files": 700,
+  "valid_completed_points": 700,
+  "missing_points": 0,
+  "missing_point_ids_sample": [],
+  "missing_point_ids_truncated": false,
+  "failure_attempt_artifacts": 0,
+  "bo_evaluations_per_nontrivial_point": 600,
+  "od_prior_sha256": "038470b0062a44cc7eb3de84617c7549ad81b7c9555b7166edf2b6877e303913",
+  "config_sha256": "0454eff43088b5f57c2914f3629fce0a3ccd08d564848dc4e74a980860ef30a9",
+  "git_commit": "f2b644d0293bcdd7d3ed3a507e7b89446482fc10",
+  "errors": []
+}

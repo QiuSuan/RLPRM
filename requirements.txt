@@ -1,0 +1,9 @@
+# CPU reference environment (Python 3.10).
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy==1.26.4
+scipy==1.15.3
+pandas==2.2.3
+networkx==3.4.2
+scikit-learn==1.6.1
+matplotlib==3.10.0
+torch==2.7.0+cpu

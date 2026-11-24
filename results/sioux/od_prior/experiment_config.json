@@ -1,0 +1,70 @@
+{
+  "version": "sf_od_prior_concentration_main_aligned_v1",
+  "network": "SiouxFalls",
+  "base_beta": [
+    -2.0,
+    2.0,
+    0.0
+  ],
+  "levels": [
+    {
+      "scenario": "uniform",
+      "label": "Uniform",
+      "concentration": 0.0,
+      "level": "Uniform"
+    },
+    {
+      "scenario": "mild",
+      "label": "Mild concentration",
+      "concentration": 0.1,
+      "level": "Mild"
+    },
+    {
+      "scenario": "moderate",
+      "label": "Moderate concentration",
+      "concentration": 0.25,
+      "level": "Moderate"
+    },
+    {
+      "scenario": "strong",
+      "label": "Strong concentration",
+      "concentration": 0.4,
+      "level": "Strong"
+    },
+    {
+      "scenario": "very_strong",
+      "label": "Very strong concentration",
+      "concentration": 0.55,
+      "level": "Very strong"
+    }
+  ],
+  "concentration_definition": "1 - H(p_OD) / log(M)",
+  "effective_od_definition": "exp(H(p_OD))",
+  "prior_family": "Randomly assigned exponentially ranked probabilities; the assignment is fixed within each BO seed and concentration controls only their steepness.",
+  "bo_seeds": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030,
+    2031,
+    2032,
+    2033,
+    2034,
+    2035
+  ],
+  "theta0": 0.0,
+  "theta1": 1.0,
+  "budget_nmax": 16,
+  "lambda_adr": 0.05,
+  "bo_n_init": 50,
+  "bo_n_iter": 250,
+  "bo_candidate_pool": 2500,
+  "optimization_samples_per_od": 10000,
+  "final_samples_per_od": 10000,
+  "optimization_sample_seed_offset": 3000,
+  "optimization_evaluation_seed_offset": 9000,
+  "prior_assignment_seed_offset": 12000,
+  "final_sample_seed_base": 19000,
+  "final_evaluation_seed": 4242
+}
