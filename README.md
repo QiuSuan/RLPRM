@@ -82,7 +82,7 @@ python main.py plot --input results --output outputs/paper_figures
 
 This produces `beta_sensitivity.png/.pdf`, `od_prior_concentration.png/.pdf`, and a redraw manifest. It reads the saved means and standard deviations; it does not reestimate them or regenerate every paper figure.
 
-[Watch or download the project overview (10 min, English narration and bilingual subtitles).](https://github.com/QiuSuan/RLPRM/releases/tag/peer-review)
+[Watch or download the project overview (10 min, English narration and bilingual subtitles).](https://github.com/QiuSuan/RLPRM/releases)
 
 ## Method scope
 
