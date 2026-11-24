@@ -82,7 +82,7 @@ python main.py plot --input results --output outputs/paper_figures
 
 输出 `beta_sensitivity.png/.pdf`、`od_prior_concentration.png/.pdf` 和重绘清单。程序直接读取保存的均值与标准差，不重新估计它们，也不代表全部论文图表均已重新生成。
 
-[下载项目介绍视频（10 分 09 秒，英文配音、中英字幕）](https://github.com/QiuSuan/RLPRM/releases/tag/peer-review)。
+[下载项目介绍视频（10 分 09 秒，英文配音、中英字幕）](https://github.com/QiuSuan/RLPRM/releases)。
 
 ## 使用时需要知道的范围
 
