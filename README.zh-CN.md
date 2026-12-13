@@ -88,7 +88,7 @@ python main.py plot --input results --output outputs/paper_figures
 
 输出 `beta_sensitivity.png/.pdf`、`od_prior_concentration.png/.pdf` 和重绘清单。程序直接读取保存的均值与标准差，不重新估计它们，也不代表全部论文图表均已重新生成。
 
-[下载项目介绍视频（10 分 09 秒，英文配音、中英字幕）](https://github.com/QiuSuan/RLPRM/releases)。
+[下载项目介绍视频（10 分 09 秒，英文配音、中英字幕）](https://github.com/QiuSuan/RLPRM/releases/tag/v0.1.0)。
 
 ## 使用时需要知道的范围
 
@@ -104,4 +104,4 @@ python main.py plot --input results --output outputs/paper_figures
 
 论文题目：*Measuring the recoverability of all individual vehicle paths with incomplete and imperfect roadside vehicle identification sensors*。Transportation Research Part C: Emerging Technologies，第 194 卷（2027），文章号 106098。[DOI](https://doi.org/10.1016/j.trc.2026.106098)。软件引用信息见 `CITATION.cff`。
 
-当前为发布候选，代码许可证等待作者选择，尚未授予开源再利用许可。数据条款和第三方归属分别见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)，不能因仓库公开就推断所有数据和代码均可任意再分发。
+RLPRM v1.0.0 公开供查阅，项目原创代码暂未授予额外的复用许可。优化器和数据的来源与使用条款见[第三方说明](THIRD_PARTY_NOTICES.md)。

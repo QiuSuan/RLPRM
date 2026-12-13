@@ -89,7 +89,7 @@ python main.py plot --input results --output outputs/paper_figures
 
 This produces `beta_sensitivity.png/.pdf`, `od_prior_concentration.png/.pdf`, and a redraw manifest. It reads the saved means and standard deviations; it does not reestimate them or regenerate every paper figure.
 
-[Watch or download the project overview (10 min, English narration and bilingual subtitles).](https://github.com/QiuSuan/RLPRM/releases)
+[Watch or download the project overview (10 min, English narration and bilingual subtitles).](https://github.com/QiuSuan/RLPRM/releases/tag/v0.1.0)
 
 ## Method scope
 
@@ -128,4 +128,4 @@ Shuhan Qiu, Guoyang Qin, Chaoteng Wu, Melvin Wong, Xuejian Chen, and Jian Sun. *
 
 `CITATION.cff` records the verified author and software-title metadata.
 
-This is a release candidate. The code license remains to be selected by the authors; no open-source reuse license is granted by this candidate. Dataset terms and third-party attribution are recorded separately in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Do not infer a license from the repository being visible on GitHub.
+RLPRM v1.0.0 is available for inspection. No additional license is granted for reuse of the original code. See [third-party notices](THIRD_PARTY_NOTICES.md) for the optimizer and dataset terms.
