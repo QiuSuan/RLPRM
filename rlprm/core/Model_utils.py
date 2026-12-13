@@ -32,7 +32,7 @@ class NestsedModel(nn.Module):
         return v_output, mu_clamped
 
 class CombinedModel(nn.Module):
-    def __init__(self, v_model, t_model, gamma_init=[0.0,0.0]):
+    def __init__(self, v_model, t_model, gamma_init=(0.0, 0.0)):
         super(CombinedModel, self).__init__()
         # 保留原有的 v_model 和 t_model
         self.v_model = v_model

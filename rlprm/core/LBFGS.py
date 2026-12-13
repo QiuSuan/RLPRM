@@ -1,3 +1,5 @@
+"""Modified PyTorch L-BFGS with feasibility checks. See THIRD_PARTY_NOTICES.md."""
+
 import torch
 from torch.optim.optimizer import Optimizer
 __all__ = ['LBFGS']
@@ -33,7 +35,8 @@ class LBFGS(Optimizer):
         tolerance_change (float): termination tolerance on function
             value/parameter changes (default: 1e-9).
         history_size (int): update history size (default: 100).
-        line_search_fn (str): either 'strong_wolfe' or None (default: None).
+        line_search_fn: retained for compatibility. Pass check_closures to step
+            to enable the feasibility-aware line search.
     """
 
     def __init__(self,
@@ -158,7 +161,7 @@ class LBFGS(Optimizer):
 
 
     @torch.no_grad()
-    def step(self, closure, check_closures=[]):
+    def step(self, closure, check_closures=()):
         """Perform a single optimization step.
 
         Args:
@@ -179,7 +182,6 @@ class LBFGS(Optimizer):
         max_eval = group['max_eval']
         tolerance_grad = group['tolerance_grad']
         tolerance_change = group['tolerance_change']
-        line_search_fn = group['line_search_fn']
         history_size = group['history_size']
 
         # NOTE: LBFGS has only global state, but we register it as state for

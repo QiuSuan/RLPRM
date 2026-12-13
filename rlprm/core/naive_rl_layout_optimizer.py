@@ -7,8 +7,7 @@ Naive sampling-based estimator for entropy metrics using RL path sampling.
 from __future__ import annotations
 
 import math
-import time
-from dataclasses import dataclass, asdict, field
+from dataclasses import dataclass, asdict
 from typing import Any, Dict, List, Optional, Sequence, Tuple
 
 import numpy as np
@@ -259,8 +258,7 @@ class NaiveRLLayoutOptimizer:
             _, u_obs_counts = np.unique(obs_ids, return_counts=True)
             _, u_joint_idx, u_joint_counts = np.unique(joint_view, return_index=True, return_counts=True)
             
-            # Recover r_id and s_id for joint entries
-            u_joint_r_ids = path_ids[u_joint_idx]
+            # Recover the observation ID for each joint entry.
             u_joint_s_ids = obs_ids[u_joint_idx]
 
             # 4. Entropy calculation
@@ -382,7 +380,7 @@ class NaiveRLLayoutOptimizer:
             "H_norm_od": float(H_norm_od),
             "H_norm_path": float(H_norm_path),
             "pfcr": float(pfcr_sum),
-            "adr": float(len(set(int(x) for x in layout.detectors)) / float(max(1, self.L))),
+            "adr": float(len(det_set) / float(max(1, self.L))),
             "per_od": per_od,
             "layout": asdict(layout),
             "config": asdict(cfg),

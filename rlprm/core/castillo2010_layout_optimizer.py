@@ -1,6 +1,5 @@
 
-from typing import List, Tuple, Sequence, Dict, Set, Any
-import numpy as np
+from typing import List, Tuple, Sequence, Dict, Set
 from dataclasses import dataclass
 
 @dataclass

@@ -52,7 +52,7 @@ def read_mm_results(obs_df, links, min_path_len=2, min_n_paths=1, n_samples=1,
 
     # obtain paths
     dests, obs = [], {}
-    path, path_len = [], 0.
+    path = []
     trip_id = None
     n_paths, max_len = 0, 0
     obs_df.loc[len(obs_df)]=[-1]*obs_df.shape[1]
@@ -143,7 +143,7 @@ def read_mm_results_d(obs_df, links, min_path_len=2, min_n_paths=2):
 
     # obtain paths
     dests, obs = [], {}
-    path, path_len = [], 0.
+    path = []
     trip_id = None
     n_paths, max_len = 0, 0
     obs_df.loc[len(obs_df)]=[-1]*obs_df.shape[1]
@@ -220,7 +220,7 @@ def read_mm_results_od(obs_df, links, min_path_len=1, min_n_paths=1):
     obs_array = obs_df[['trip_id', 'link_id']].values
     obs_array = np.vstack([obs_array, [-1, -1]])  # Add dummy row to handle last trip
 
-    origin_dests, obs = [], {}
+    obs = {}
     path, trip_id = [], None
     n_paths, max_len = 0, 0
 

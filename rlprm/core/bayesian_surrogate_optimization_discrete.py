@@ -423,7 +423,6 @@ class BayesianSurrogateOptimizerDiscrete:
             pool = max(1, pool)
             n_rand = int(round(float(pool) * float(cfg.candidate_random_frac)))
             n_rand = max(0, min(pool, n_rand))
-            n_mut = pool - n_rand
 
             candidates: List[List[int]] = []
             seen: set = set()
@@ -451,7 +450,7 @@ class BayesianSurrogateOptimizerDiscrete:
             else:
                 bases = [best_det]
 
-            # 按 mutate_per_base 生成变异点，直到填满 n_mut
+            # Fill the remaining candidate pool by mutation.
             # Prevent infinite loop if search space is small
             attempts = 0
             max_attempts = pool * 5

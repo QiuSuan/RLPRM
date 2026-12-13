@@ -13,7 +13,6 @@ rlpr_layout_optimizer.py
 from __future__ import annotations
 
 import math
-import time
 from dataclasses import dataclass, asdict, field
 from typing import Any, Dict, List, Optional, Sequence, Tuple
 
@@ -983,7 +982,6 @@ class RLPRLayoutOptimizer:
 
             num_uniq = int(len(obs_counts))
             s_raw_tuples = []
-            s_star_tuples = []
             w_raw_list = []
             
             theta_o = float(det_rates.get(int(o), 0.0))
