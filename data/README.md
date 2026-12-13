@@ -2,9 +2,9 @@
 
 ## Sioux Falls network
 
-`sioux_falls/node.csv` and `link.csv` are the project's processed Sioux Falls inputs: 24 nodes and 76 directed physical links. They were copied unchanged into this candidate. Their hashes are recorded in `results/manifest.csv`.
+`sioux_falls/node.csv` and `link.csv` are the project's processed Sioux Falls inputs: 24 nodes and 76 directed physical links. Their hashes are recorded in `results/manifest.csv`.
 
-The accompanying paper identifies [Transportation Networks for Research](https://github.com/bstabler/TransportationNetworks) as the benchmark source. Its current README states that datasets are provided for academic research and require acknowledgement of their source. These terms are separate from any license later chosen for the RLPRM code. The upstream project also credits the original data contributors. Source documentation checked on 2026-10-29; do not relabel the benchmark as author-owned unrestricted data.
+The accompanying paper identifies [Transportation Networks for Research](https://github.com/bstabler/TransportationNetworks) as the benchmark source. Its current README states that datasets are provided for academic research and require acknowledgement of their source. These terms are separate from the terms for RLPRM code. The upstream project also credits the original data contributors. Source documentation checked on 2026-10-29; do not relabel the benchmark as author-owned unrestricted data.
 
 | File | Fields used by the released loader |
 |---|---|
