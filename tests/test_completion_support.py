@@ -3,9 +3,7 @@ import os
 os.environ['MKL_THREADING_LAYER'] = 'SEQUENTIAL'
 for name in ('OMP_NUM_THREADS', 'MKL_NUM_THREADS', 'OPENBLAS_NUM_THREADS'):
     os.environ[name] = '2'
-import sys
 import unittest
-from pathlib import Path
 from types import SimpleNamespace
 import torch
 import numpy as np

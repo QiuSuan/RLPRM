@@ -8,13 +8,10 @@ These are solver/lifecycle checks, not substitutes for the real-data diagnostics
 """
 from __future__ import annotations
 
-import sys
 import unittest
-from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import Mock, patch
 
-import torch  # Import the project's Torch runtime before NumPy/MKL on Windows.
 import numpy as np
 from scipy import sparse
 
